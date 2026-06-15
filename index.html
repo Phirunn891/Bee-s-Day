@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, My Love 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Lato:wght@300;400;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle canvas -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Floating hearts background -->
+  <div class="floating-hearts" id="floatingHearts"></div>
+
+  <!-- Main container -->
+  <div class="card-container" id="cardContainer">
+
+    <!-- Scene 1: Happy Birthday -->
+    <section class="scene" id="scene1" data-scene="1">
+      <div class="scene-inner">
+        <div class="photo-frame frame-main">
+          <img src="image/photo_2026-06-15_11-59-26.jpg" alt="My Love" class="hero-photo" id="heroPhoto" />
+          <div class="photo-glow"></div>
+        </div>
+        <div class="scene-text">
+          <p class="subtitle animate-up delay-1">~ A Birthday Message ~</p>
+          <h1 class="main-title animate-up delay-2">Happy Birthday,<br/><em>My Love</em> ❤️</h1>
+          <div class="heart-divider animate-up delay-3">
+            <span>♥</span><span>♥</span><span>♥</span>
+          </div>
+        </div>
+        <button class="next-btn animate-up delay-4" onclick="nextScene()" id="startBtn">
+          Begin Our Journey <span class="btn-arrow">→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Scene 2: Hardworking girl -->
+    <section class="scene hidden" id="scene2" data-scene="2">
+      <div class="scene-inner scene-split">
+        <div class="image-collage">
+          <div class="collage-img img-1">
+            <img src="image/photo_2025-06-14_20-42-01.jpg" alt="Memory 1" />
+          </div>
+          <div class="collage-img img-2">
+            <img src="image/photo_2025-06-14_23-44-24.jpg" alt="Memory 2" />
+          </div>
+          <div class="collage-img img-3">
+            <img src="image/photo_2026-06-15_11-59-15.jpg" alt="Memory 3" />
+          </div>
+        </div>
+        <div class="scene-text text-right">
+          <div class="scene-number">02</div>
+          <p class="quote animate-up">"To the most hardworking<br/>and inspiring girl I know..."</p>
+          <p class="sub-quote animate-up delay-1">You make everything you do look like art.</p>
+        </div>
+      </div>
+      <div class="scene-nav">
+        <button class="nav-btn prev" onclick="prevScene()">←</button>
+        <button class="nav-btn next" onclick="nextScene()">→</button>
+      </div>
+    </section>
+
+    <!-- Scene 3: Wishes -->
+    <section class="scene hidden" id="scene3" data-scene="3">
+      <div class="scene-inner scene-center">
+        <div class="wishes-container">
+          <div class="scene-number">03</div>
+          <h2 class="wish-title animate-up">My Wishes For You</h2>
+          <div class="wishes-grid">
+            <div class="wish-card animate-card delay-1">
+              <div class="wish-icon">🌟</div>
+              <p>May your <strong>dreams come true</strong></p>
+            </div>
+            <div class="wish-card animate-card delay-2">
+              <div class="wish-icon">😊</div>
+              <p>May your <strong>smile shine brighter</strong></p>
+            </div>
+            <div class="wish-card animate-card delay-3">
+              <div class="wish-icon">💕</div>
+              <p>May your <strong>heart be filled<br/>with happiness</strong></p>
+            </div>
+          </div>
+          <div class="photo-strip animate-up delay-4">
+            <img src="image/photo_2026-06-15_11-59-18.jpg" alt="Memory" />
+            <img src="image/photo_2026-06-15_11-59-19.jpg" alt="Memory" />
+          </div>
+        </div>
+      </div>
+      <div class="scene-nav">
+        <button class="nav-btn prev" onclick="prevScene()">←</button>
+        <button class="nav-btn next" onclick="nextScene()">→</button>
+      </div>
+    </section>
+
+    <!-- Scene 4: Thank You -->
+    <section class="scene hidden" id="scene4" data-scene="4">
+      <div class="scene-inner scene-split reverse">
+        <div class="scene-text text-left">
+          <div class="scene-number">04</div>
+          <h2 class="thank-title animate-up">"Thank you<br/>for being you."</h2>
+          <p class="thank-sub animate-up delay-1">
+            Every moment with you is a blessing.<br/>
+            You are my greatest joy.
+          </p>
+          <div class="photo-single animate-up delay-2">
+            <img src="image/photo_2026-06-15_12-00-16.jpg" alt="Memory" />
+          </div>
+        </div>
+        <div class="thank-photo animate-up delay-1">
+          <img src="image/photo_2026-06-15_11-59-15.jpg" alt="My Love" class="side-photo" />
+          <div class="rose-decoration">🌹</div>
+        </div>
+      </div>
+      <div class="scene-nav">
+        <button class="nav-btn prev" onclick="prevScene()">←</button>
+        <button class="nav-btn next" onclick="nextScene()">→</button>
+      </div>
+    </section>
+
+    <!-- Scene 5: Final with video -->
+    <section class="scene hidden" id="scene5" data-scene="5">
+      <div class="scene-inner scene-final">
+        <div class="final-text animate-up">
+          <div class="cake-icon">🎂</div>
+          <h1 class="final-title">Happy Birthday!</h1>
+          <p class="sparkle-text">✨ 🎉 ✨</p>
+          <p class="love-message">
+            I love you <strong>today</strong>, <strong>tomorrow</strong>, and <strong>always</strong>. 💖
+          </p>
+        </div>
+        <div class="video-container animate-up delay-2">
+          <div class="video-frame">
+            <video id="birthdayVideo" controls playsinline preload="metadata">
+              <source src="video/C1069.MP4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <div class="video-overlay" id="videoOverlay" onclick="playVideo()">
+              <div class="play-btn-big">▶</div>
+              <p>Press play for a special surprise 🎁</p>
+            </div>
+          </div>
+        </div>
+        <div class="final-photos animate-up delay-3">
+          <img src="image/photo_2025-06-14_20-42-01.jpg" alt="Us" />
+          <img src="image/photo_2026-06-15_11-59-26.jpg" alt="Us" />
+          <img src="image/photo_2025-06-14_23-44-24.jpg" alt="Us" />
+        </div>
+        <button class="restart-btn animate-up delay-4" onclick="restartCard()">
+          ↺ Replay from the start
+        </button>
+      </div>
+      <div class="scene-nav">
+        <button class="nav-btn prev" onclick="prevScene()">←</button>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Progress dots -->
+  <div class="progress-dots" id="progressDots">
+    <span class="dot active" onclick="goToScene(1)"></span>
+    <span class="dot" onclick="goToScene(2)"></span>
+    <span class="dot" onclick="goToScene(3)"></span>
+    <span class="dot" onclick="goToScene(4)"></span>
+    <span class="dot" onclick="goToScene(5)"></span>
+  </div>
+
+  <!-- Confetti canvas -->
+  <canvas id="confettiCanvas"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
